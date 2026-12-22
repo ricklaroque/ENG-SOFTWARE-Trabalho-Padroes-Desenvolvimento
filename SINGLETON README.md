@@ -84,5 +84,4 @@ orc2.exibirStatus();
 
 console.log("Orc1 e Orc2 são iguais?", orc1 === orc2); 
 console.log("Gerador é Singleton?", geradorOrcs === CriadorDeOrcs.getInstancia());
-
-
+```

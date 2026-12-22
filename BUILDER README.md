@@ -73,3 +73,4 @@ const orc2 = new InimigoBuilder()
   .setVida(100)
   .setArma("Machado")
   .build();
+```
